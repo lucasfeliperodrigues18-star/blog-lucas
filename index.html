@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BioBlog | Lucas Felipe Rodrigues — Aulas do Prof. Gilberto Aguiar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <div>
+        <h1 class="logo">BioBlog</h1>
+        <p class="subtitulo">Por <strong>Lucas Felipe Rodrigues</strong> • Estudos de Biologia com o <strong>Prof. Gilberto Aguiar</strong></p>
+      </div>
+      <nav aria-label="Navegação principal">
+        <ul class="menu-lista">
+          <li><a href="#sobre">Sobre o Projeto</a></li>
+          <li><a href="#artigos">Artigos de Aula</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="sobre" class="banner-intro" aria-labelledby="titulo-sobre">
+      <h2 id="titulo-sobre">Explorando a Ciência da Vida</h2>
+      <p>
+        Espaço dedicado aos resumos, experimentos e reflexões desenvolvidos nas aulas de Biologia 
+        ministradas pelo <strong>Prof. Gilberto Aguiar</strong>. Interaja com os conteúdos abaixo!
+      </p>
+    </section>
+
+    <section id="artigos" class="feed-posts" aria-label="Lista de artigos de Biologia">
+      
+      <!-- Artigo 1 -->
+      <article class="post-card" data-likes-iniciais="9">
+        <img 
+          src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=900&q=80" 
+          alt="Folhas verdes iluminadas pelo sol mostrando nervuras vegetais" 
+          class="post-imagem"
+        >
+        <div class="post-conteudo">
+          <div class="post-meta">
+            <span class="tag-tema">Botânica e Ecologia</span>
+            <time datetime="2026-05-10">10 de Maio de 2026</time>
+          </div>
+          <h3>Fotossíntese: Como as Plantas Transformam Luz em Energia</h3>
+          <p>
+            Na aula desta semana com o Prof. Gilberto Aguiar, analisamos as etapas fotoquímica e química 
+            da fotossíntese e sua importância vital para a regulação do carbono na atmosfera.
+          </p>
+          
+          <div class="interacao-barra">
+            <button type="button" class="btn-curtir" aria-pressed="false" aria-label="Curtir artigo sobre Fotossíntese">
+              Curtir
+            </button>
+            <span class="contador-texto" aria-live="polite">
+              <strong class="contador-numero">9</strong> curtidas
+            </span>
+            <span class="status-destaque" aria-live="polite"></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Artigo 2 -->
+      <article class="post-card" data-likes-iniciais="4">
+        <img 
+          src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=900&q=80" 
+          alt="Equipamentos de laboratório de biologia com frascos de pesquisa" 
+          class="post-imagem"
+        >
+        <div class="post-conteudo">
+          <div class="post-meta">
+            <span class="tag-tema">Genética</span>
+            <time datetime="2026-05-18">18 de Maio de 2026</time>
+          </div>
+          <h3>As Leis de Mendel e a Hereditariedade no Cotidiano</h3>
+          <p>
+            Resumo prático dos cruzamentos genéticos, alelos dominantes e recessivos discutidos em sala, 
+            mostrando como características biológicas são transmitidas entre gerações.
+          </p>
+          
+          <div class="interacao-barra">
+            <button type="button" class="btn-curtir" aria-pressed="false" aria-label="Curtir artigo sobre Leis de Mendel">
+              Curtir
+            </button>
+            <span class="contador-texto" aria-live="polite">
+              <strong class="contador-numero">4</strong> curtidas
+            </span>
+            <span class="status-destaque" aria-live="polite"></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Artigo 3 -->
+      <article class="post-card" data-likes-iniciais="12">
+        <img 
+          src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" 
+          alt="Raios de sol atravessando árvores densas em uma floresta preservada" 
+          class="post-imagem"
+        >
+        <div class="post-conteudo">
+          <div class="post-meta">
+            <span class="tag-tema">Meio Ambiente</span>
+            <time datetime="2026-05-25">25 de Maio de 2026</time>
+          </div>
+          <h3>Biodiversidade Brasileira e Conservação de Biomas</h3>
+          <p>
+            Reflexão sobre o impacto das ações humanas nas cadeias alimentares e o papel da ciência 
+            na preservação da Mata Atlântica e demais biomas nacionais.
+          </p>
+          
+          <div class="interacao-barra">
+            <button type="button" class="btn-curtir" aria-pressed="false" aria-label="Curtir artigo sobre Biodiversidade Brasileira">
+              Curtir
+            </button>
+            <span class="contador-texto" aria-live="polite">
+              <strong class="contador-numero">12</strong> curtidas
+            </span>
+            <span class="status-destaque" aria-live="polite"></span>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Desenvolvido por <strong>Lucas Felipe Rodrigues</strong> • Disciplina de Biologia — <strong>Prof. Gilberto Aguiar</strong></p>
+      <p class="nota-etica">Projeto construído com foco em acessibilidade web e interações digitais transparentes.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
